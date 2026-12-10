@@ -1,6 +1,7 @@
 ---
 license: cc-by-sa-4.0
 language:
+- be
 - bg
 - bs
 - cs
@@ -8,8 +9,10 @@ language:
 - mk
 - sk
 - sl
+- ru
 - sr
 - uk
+- isv
 pretty_name: Related languages test
 size_categories:
 - n<1K
@@ -19,6 +22,8 @@ configs:
 - config_name: slavic
   data_files: data/slavic/standard_mixing.tsv
   default: true
+- config_name: scripts
+  data_files: data/scripts/script_pairs.tsv
 ---
 
 # Related languages test
@@ -43,11 +48,33 @@ Data is grouped by language family, one folder each, same columns everywhere:
 
 | family | folder | languages | state |
 |---|---|---|---|
-| Slavic | `data/slavic/` | bg, bs, cs, hr, mk, sk, sl, sr, uk | version 0, about 300 forms |
+| Slavic | `data/slavic/` | be, bg, bs, cs, hr, mk, ru, sk, sl, sr, uk | version 0, about 400 forms |
 | Scandinavian | `data/scandinavian/` | nb, da, sv | planned |
 
-A test of writing one language in several scripts (Interslavic in Latin, Cyrillic and
-Glagolitic, Serbian in both of its alphabets) is planned as well.
+## Scripts: one word, several alphabets
+
+`data/scripts/script_pairs.tsv` (config `scripts`) holds the same word written in several
+scripts, for testing whether a model can move a text between alphabets without inventing letters:
+
+| column | meaning |
+|---|---|
+| `lang` | `isv` (Interslavic) or `sr` (Serbian) |
+| `latin` | the word in Latin script |
+| `cyrillic` | the same word in Cyrillic |
+| `glagolitic` | Interslavic only: the same word in Glagolitic |
+
+About 600 rows: the 300 most frequent words of each language in the Interslove keyboard's
+lists, written with the keyboard's own conversion tables (`Script.kt` in the keyboard
+repository, MIT), so the test writes exactly what the keyboard writes. Serbian uses the
+standard one-to-one pairing of its two alphabets. The Glagolitic of Interslavic follows the
+keyboard's table: `ja`, `ju`, `jo` as ligatures, every `dz` as dzelo `ⰷ`, `y` as `ⱏⰹ`.
+This is the keyboard's convention and differs in places from other converters (for example
+`@interslavic/utils` writes `y` as `ⱐⰹ` and `šč` as `ⱋ`); a `j` before a vowel is `ⰹ` even after
+`l` or `n` (`poslědnji` → `ⱂⱁⱄⰾⱑⰴⱀⰹⰻ`). Cyrillic matches the standard Interslavic alphabet.
+
+`tools/build_scripts.py <keyboard repo>` rebuilds the file; with `--check` it compares the file
+with a fresh build, checks that every letter stays in its Unicode block, and must catch one
+deliberately wrong letter.
 
 ## Where the data comes from
 

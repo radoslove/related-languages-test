@@ -1,4 +1,16 @@
 lang	form	label	norm	source	reviewer	date
+be	дракона	standard		https://en.wiktionary.org/wiki/дракон#Belarusian	slawista+wikt	261210
+be	дурня	standard		https://en.wiktionary.org/wiki/дурань#Belarusian	slawista+wikt	261210
+be	папе	standard		https://en.wiktionary.org/wiki/поп#Belarusian	slawista+wikt	261210
+be	поза	standard		https://en.wiktionary.org/wiki/поза#Belarusian	slawista+wikt	261210
+be	помню	standard		https://en.wiktionary.org/wiki/помніць#Belarusian	slawista+wikt	261210
+be	пытаемся	standard		https://en.wiktionary.org/wiki/пытацца#Belarusian	slawista+wikt	261210
+be	ранку	standard		https://en.wiktionary.org/wiki/ранка#Belarusian	slawista+wikt	261210
+be	року	standard		https://en.wiktionary.org/wiki/рок#Belarusian	slawista+wikt	261210
+be	слову	standard		https://en.wiktionary.org/wiki/слова#Belarusian	slawista+wikt	261210
+be	тату	standard		https://en.wiktionary.org/wiki/тата#Belarusian	slawista+wikt	261210
+be	трус	standard		https://en.wiktionary.org/wiki/трус#Belarusian	slawista+wikt	261210
+be	якою	standard		https://en.wiktionary.org/wiki/якою#Belarusian	slawista+wikt	261210
 bg	брате	standard		https://rechnik.chitanka.info/w/брате	slawista	261210
 bg	будала	standard		https://rechnik.chitanka.info/w/будала	slawista	261210
 bg	величества	standard		https://rechnik.chitanka.info/w/величества	slawista	261210
@@ -84,6 +96,8 @@ cs	škaredé	standard		https://prirucka.ujc.cas.cz/?slovo=škaredé	slawista	261
 hr	advokate	standard		https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
 hr	advokatu	standard		https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
 hr	aprila	standard		https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
+hr	bele	neighbour	bijele	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	beli	neighbour	bijeli	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 hr	belo	neighbour	bijelo	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: dial=Ekavian	slawista+wikt	261210
 hr	belom	neighbour	bijelom	https://hjp.znanje.hr	slawista	261210
 hr	belu	neighbour	bijelu	https://hjp.znanje.hr	slawista	261210
@@ -97,12 +111,18 @@ hr	fabrike	neighbour	tvornice	slawista medium + en.wiktionary (kaikki, zrzut 261
 hr	fabriku	neighbour		slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 hr	hiljadama	standard		https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
 hr	inostranstvu	neighbour	inozemstvu	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	jezgro	standard		https://hjp.znanje.hr/index.php?show=search	hjp	261210
 hr	kiriju	neighbour	najamninu	https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
 hr	komandanta	standard		https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
 hr	komandire	standard		https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
 hr	komšija	neighbour	susjed	https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
 hr	komšije	neighbour	susjedi	https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
 hr	krompira	neighbour	krumpira	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: geo=Bosnia/Montenegro/Serbia; HJP: brak hasła	slawista+wikt	261210
+hr	lična	standard		https://hjp.znanje.hr/index.php?show=search	hjp	261210
+hr	lične	standard		https://hjp.znanje.hr/index.php?show=search	hjp	261210
+hr	lični	standard		https://hjp.znanje.hr/index.php?show=search	hjp	261210
+hr	ličnog	standard		https://hjp.znanje.hr/index.php?show=search	hjp	261210
+hr	ličnu	standard		https://hjp.znanje.hr/index.php?show=search	hjp	261210
 hr	naučna	standard		https://hjp.znanje.hr/	owner+hjp	261210
 hr	naučne	standard		https://hjp.znanje.hr/	owner+hjp	261210
 hr	neprijatna	standard		https://hjp.znanje.hr/	owner+hjp	261210
@@ -110,8 +130,11 @@ hr	novembra	standard		https://hjp.znanje.hr/index.php?show=search	slawista+hjp	2
 hr	odbrani	neighbour	obrani	https://hjp.znanje.hr	slawista	261210
 hr	oktobar	standard		https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
 hr	oktobra	standard		https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
+hr	parče	neighbour	komad	https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
 hr	pasulj	neighbour	grah	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 hr	pijaci	neighbour	tržnici	https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
+hr	planetama	neighbour	planetima	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	platu	standard		https://hjp.znanje.hr/index.php?show=search	hjp	261210
 hr	poreklo	neighbour	porijeklo	https://hjp.znanje.hr	slawista	261210
 hr	poređenju	neighbour	usporedbi	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: geo=Bosnia/Serbia; HJP: brak hasła	slawista+wikt	261210
 hr	porodična	standard		https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
@@ -129,69 +152,118 @@ hr	supa	neighbour	juha	https://hjp.znanje.hr/index.php?show=search	slawista+hjp	
 hr	supu	neighbour	juhu	https://hjp.znanje.hr/index.php?show=search_by_id&id=d1pvWhI%3D	slawista+hjp	261210
 hr	svest	neighbour	svijest	https://hjp.znanje.hr	slawista	261210
 hr	talasa	neighbour	vala	https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
+hr	uhapse	standard		https://hjp.znanje.hr/index.php?show=search	hjp	261210
+hr	uhapsila	standard		https://hjp.znanje.hr/index.php?show=search	hjp	261210
 hr	uhapsim	standard		https://hjp.znanje.hr/	owner+hjp	261210
+hr	uputstvo	neighbour	uputa	https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
 hr	uspem	neighbour	uspijem	https://hjp.znanje.hr	slawista	261210
 hr	uspemo	neighbour	uspijemo	https://hjp.znanje.hr	slawista	261210
 hr	uspeš	neighbour	uspiješ	https://hjp.znanje.hr	slawista	261210
 hr	učestvovao	neighbour	sudjelovao	https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
+hr	učestvovati	neighbour	sudjelovati	https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
 hr	učestvujem	neighbour	sudjelujem	https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
+hr	voza	neighbour	vlaka	https://hjp.znanje.hr/index.php?show=search_by_id&id=f19vURd8	slawista+hjp	261210
 hr	vozom	neighbour	vlakom	https://hjp.znanje.hr/index.php?show=search_by_id&id=f19vURd8	slawista+hjp	261210
 hr	vozu	neighbour	vlaku	https://hjp.znanje.hr/index.php?show=search_by_id&id=f19vURd8	slawista+hjp	261210
+hr	zavisnost	standard		https://hjp.znanje.hr/index.php?show=search	hjp	261210
+hr	zvanični	neighbour	službeni	https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
 hr	đubreta	neighbour	smeća	https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
 hr	šampionat	standard		https://hjp.znanje.hr/index.php?show=search	slawista+hjp	261210
 hr	šema	neighbour	shema	https://hjp.znanje.hr	slawista	261210
 hr	španski	neighbour	španjolski	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: geo=Bosnia/Serbia	slawista+wikt	261210
+hr	štampa	standard		https://hjp.znanje.hr/index.php?show=search	hjp	261210
+hr	štampu	standard		https://hjp.znanje.hr/index.php?show=search	hjp	261210
+mk	бака	neighbour	баба	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 mk	ваљда	neighbour	веројатно	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
 mk	воде	neighbour		slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	говна	neighbour	гомна	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	дана	neighbour	дена	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 mk	дане	neighbour	денови	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
+mk	деси	neighbour	случи	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 mk	дешава	neighbour		slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 mk	едва	neighbour		slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 mk	забрави	neighbour	заборави	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w bg	slawista+wikt	261210
 mk	занима	neighbour	се занимава	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
 mk	зато	neighbour	затоа	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
+mk	змај	neighbour	змеј	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	знакови	neighbour	знаци	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	знате	neighbour	знаете	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	испод	neighbour	под	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 mk	кост	neighbour	коска	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
+mk	лопови	neighbour	крадци	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 mk	минут	neighbour		slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 mk	многи	neighbour	многу	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
+mk	нама	neighbour	нам	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	нико	neighbour	никој	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 mk	никога	neighbour		slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	ногу	neighbour	нога	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	позив	neighbour	повик	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 mk	понаша	neighbour	се однесува	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
 mk	поред	neighbour	покрај	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
+mk	представник	neighbour	претставник	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	раме	neighbour	рамо	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	сати	neighbour	саати	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 mk	секунд	neighbour		slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	стопала	neighbour	стапала	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	стопало	neighbour	стапало	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 mk	тамо	neighbour	таму	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
 mk	тата	neighbour	тато	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
 mk	чака	neighbour		slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+ru	колись	standard		https://en.wiktionary.org/wiki/колись#Russian	slawista+wikt	261210
+ru	кров	standard		https://en.wiktionary.org/wiki/кров#Russian	slawista+wikt	261210
+ru	рани	standard		https://en.wiktionary.org/wiki/рань#Russian	slawista+wikt	261210
 sk	bolestí	standard		https://slovnik.juls.savba.sk/?w=bolestí	slawista	261210
 sk	boty	neighbour	topánky	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
 sk	bych	neighbour	by som	https://slovnik.juls.savba.sk/?w=bych	slawista	261210
 sk	centru	standard		https://slovnik.juls.savba.sk/?w=centru	slawista	261210
 sk	chápu	neighbour	chápem	https://slovnik.juls.savba.sk/?w=chápu	slawista	261210
+sk	dopisy	neighbour	listy	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sk	doporučil	neighbour	odporučil	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
 sk	hajzlu	neighbour		slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
 sk	horké	standard		https://slovnik.juls.savba.sk/?w=horké	slawista	261210
+sk	hraje	neighbour	hrá	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sk	hraješ	neighbour	hráš	https://slovnik.juls.savba.sk/?w=hraješ	slawista	261210
 sk	jasnou	neighbour	jasnú	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
 sk	jede	neighbour	ide	https://slovnik.juls.savba.sk/?w=jede	slawista	261210
+sk	leda	neighbour	ľadu	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sk	maminku	neighbour	mamičku	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
+sk	medaile	neighbour	medaila	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sk	mise	neighbour	misia	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sk	možná	standard		https://slovnik.juls.savba.sk/?w=možná	slawista	261210
 sk	napíšu	neighbour	napíšem	https://slovnik.juls.savba.sk/?w=napíšu	slawista	261210
 sk	není	neighbour	nie je	https://slovnik.juls.savba.sk/?w=není	slawista	261210
 sk	násilí	standard		https://slovnik.juls.savba.sk/?w=násilí	slawista	261210
+sk	okamžiku	neighbour	okamihu	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sk	ovšem	neighbour	avšak	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
+sk	označení	neighbour	označenie	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	parta	neighbour	partia	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	poblíž	neighbour	blízko	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sk	pohodlí	standard		https://slovnik.juls.savba.sk/?w=pohodlí	slawista	261210
+sk	postel	neighbour	posteľ	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	použití	neighbour	použitie	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sk	ručník	neighbour	uterák	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	sluchátka	neighbour	slúchadlá	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sk	tedy	neighbour	teda	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	utrpení	neighbour	utrpenie	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	vašemu	neighbour	vášmu	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sk	volný	neighbour	voľný	https://slovnik.juls.savba.sk/?w=volný	slawista	261210
 sk	vybavení	standard		https://slovnik.juls.savba.sk/?w=vybavení	slawista	261210
 sk	vypadal	neighbour	vyzeral	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
 sk	vypadala	neighbour	vyzerala	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	vypadalo	neighbour	vyzeralo	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	vypadám	neighbour	vyzerám	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sk	vypadáte	neighbour	vyzeráte	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
 sk	vzbudil	standard		https://slovnik.juls.savba.sk/?w=vzbudil	slawista	261210
+sk	zabezpečení	neighbour	zabezpečenie	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sk	zbytku	neighbour	zvyšku	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
 sk	zelenou	standard		https://slovnik.juls.savba.sk/?w=zelenou	slawista	261210
+sk	znamení	neighbour	znamenie	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	úsilí	neighbour	úsilie	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sk	čertu	neighbour	čertovi	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
 sk	šanci	standard		https://slovnik.juls.savba.sk/?w=šanci	slawista	261210
 sk	špatné	neighbour	zlé	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
 sk	špatný	neighbour	zlý	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
+sk	šuplíku	neighbour	šuflíku	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sl	advokata	standard		https://fran.si/iskanje?View=1&Query=advokat	slawista	261210
 sl	budi	standard		https://fran.si/iskanje?View=1&Query=buditi	slawista+fran	261210
 sl	dobit	standard		https://fran.si/iskanje?View=1&Query=dobit	slawista+fran	261210
@@ -248,9 +320,12 @@ sr	streljiva	neighbour	municije	slawista medium + en.wiktionary (kaikki, zrzut 2
 sr	svibanj	neighbour	maj	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sr	zaljev	neighbour	zaliv	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sr	španjolske	neighbour	španske	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+uk	бренди	standard		https://goroh.pp.ua/Словозміна/бренди	slawista+bielik	261210
 uk	версій	standard		https://goroh.pp.ua/Словозміна/версій	slawista	261210
 uk	верхніх	standard		https://goroh.pp.ua/Словозміна/верхніх	slawista	261210
+uk	включена	standard		https://goroh.pp.ua/Словозміна/включена	slawista+bielik	261210
 uk	герба	standard		https://goroh.pp.ua/Словозміна/герба	slawista	261210
+uk	гонки	standard		https://goroh.pp.ua/Словозміна/гонки	slawista+bielik	261210
 uk	графа	standard		https://goroh.pp.ua/Словозміна/графа	slawista	261210
 uk	графіку	standard		https://goroh.pp.ua/Словозміна/графіку	slawista	261210
 uk	дина	standard		https://goroh.pp.ua/	owner+slawista	261210
@@ -274,13 +349,17 @@ uk	конкурсу	standard		https://goroh.pp.ua/Словозміна/конк�
 uk	культуру	standard		https://goroh.pp.ua/Словозміна/культуру	slawista	261210
 uk	ліній	standard		https://goroh.pp.ua/Словозміна/ліній	slawista	261210
 uk	медалі	standard		https://goroh.pp.ua/Словозміна/медалі	slawista	261210
+uk	мостик	standard		https://goroh.pp.ua/Словозміна/мостик	slawista+bielik	261210
 uk	мільярда	standard		https://goroh.pp.ua/Словозміна/мільярда	slawista	261210
 uk	назначено	standard		https://goroh.pp.ua/	owner+slawista	261210
 uk	нафту	standard		https://goroh.pp.ua/Словозміна/нафту	slawista	261210
 uk	незалежна	standard		https://goroh.pp.ua/Словозміна/незалежна	slawista	261210
+uk	некрасиво	standard		https://goroh.pp.ua/Словозміна/некрасиво	slawista+bielik	261210
 uk	ногам	standard		https://goroh.pp.ua/Словозміна/ногам	slawista	261210
+uk	ордера	standard		https://goroh.pp.ua/Словозміна/ордера	slawista+bielik	261210
 uk	палка	standard		https://goroh.pp.ua/Словозміна/палка	slawista	261210
 uk	плато	standard		https://goroh.pp.ua/Словозміна/плато	slawista	261210
+uk	побач	standard		https://goroh.pp.ua/Словозміна/побач	slawista+bielik	261210
 uk	повторите	standard		https://goroh.pp.ua/Словозміна/повторите	slawista	261210
 uk	поколений	neighbour	поколінь	https://goroh.pp.ua/Словозміна/поколений	slawista	261210
 uk	почистить	standard		https://goroh.pp.ua/Словозміна/почистить	slawista	261210
@@ -290,7 +369,11 @@ uk	приступить	standard		https://goroh.pp.ua/Словозміна/пр�
 uk	рангу	standard		https://goroh.pp.ua/Словозміна/рангу	slawista	261210
 uk	склалася	standard		https://goroh.pp.ua/Словозміна/склалася	slawista	261210
 uk	сталі	standard		https://goroh.pp.ua/Словозміна/сталі	slawista	261210
+uk	стража	standard		https://goroh.pp.ua/Словозміна/стража	slawista+bielik	261210
+uk	стражу	standard		https://goroh.pp.ua/Словозміна/стражу	slawista+bielik	261210
+uk	труд	standard		https://goroh.pp.ua/Словозміна/труд	slawista+bielik	261210
 uk	тура	standard		https://goroh.pp.ua/Словозміна/тура	slawista	261210
+uk	тьма	standard		https://goroh.pp.ua/Словозміна/тьма	slawista+bielik	261210
 uk	удалося	standard		https://goroh.pp.ua/Словозміна/удалося	slawista	261210
 uk	укусила	standard		https://goroh.pp.ua/Словозміна/укусила	slawista	261210
 uk	умирала	standard		https://goroh.pp.ua/Словозміна/умирала	slawista	261210
