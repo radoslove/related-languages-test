@@ -20,7 +20,7 @@ import re
 import sys
 from pathlib import Path
 
-SOURCED = re.compile(r"hjp|fran\.si|ujc|goroh|chitanka|juls|wiktionary|kaikki|ordbokene|ord\.uib", re.I)
+SOURCED = re.compile(r"hjp|fran\.si|ujc|goroh|chitanka|juls|wiktionary|kaikki|ordbokene|ord\.uib|leipzig", re.I)
 FAMILY = {"nb": "scandinavian", "da": "scandinavian", "sv": "scandinavian", "nn": "scandinavian"}
 
 

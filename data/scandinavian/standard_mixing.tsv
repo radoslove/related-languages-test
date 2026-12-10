@@ -1,16 +1,21 @@
 lang	form	label	norm	source	reviewer	date
 nb	anderledes	neighbour	annerledes	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	att	neighbour	at	Leipzig Corpora Collection nob_newscrawl_2019_100K (CC BY 4.0) + Bokmålsordboka (ordbøkene.no, CC-BY 4.0)	norsk-tutor+korpus	261210
 nb	efter	neighbour	etter	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
 nb	finns	neighbour	finnes	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
 nb	giftes	standard		Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
 nb	goddag	standard		Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
 nb	have	neighbour	ha	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
 nb	hospitalet	standard		Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	hov	standard		Leipzig Corpora Collection nob_newscrawl_2019_100K (CC BY 4.0) + Bokmålsordboka (ordbøkene.no, CC-BY 4.0)	norsk-tutor+korpus	261210
 nb	hoved	neighbour	hode	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
 nb	hurtigere	standard		Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	ihjel	neighbour	i hjel	Leipzig Corpora Collection nob_newscrawl_2019_100K (CC BY 4.0) + Bokmålsordboka (ordbøkene.no, CC-BY 4.0)	norsk-tutor+korpus	261210
 nb	ihop	neighbour	sammen	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
 nb	just	standard		Bokmålsordboka API (ord.uib.no), CC BY 4.0	owner+norsk-tutor	261210
 nb	kunde	standard		Bokmålsordboka API (ord.uib.no), CC BY 4.0	owner+norsk-tutor	261210
+nb	lade	standard		Leipzig Corpora Collection nob_newscrawl_2019_100K (CC BY 4.0) + Bokmålsordboka (ordbøkene.no, CC-BY 4.0)	norsk-tutor+korpus	261210
+nb	lave	standard		Leipzig Corpora Collection nob_newscrawl_2019_100K (CC BY 4.0) + Bokmålsordboka (ordbøkene.no, CC-BY 4.0)	norsk-tutor+korpus	261210
 nb	låt	standard		Bokmålsordboka API (ord.uib.no), CC BY 4.0	owner+norsk-tutor	261210
 nb	mit	neighbour	mitt	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
 nb	pas	neighbour	pass	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
