@@ -6,7 +6,7 @@ and verdicts without a source stay out.
 
     python -X utf8 tools/export_from_keyboard.py C:/Projects/keyboard-interslavic
 
-Writes data/standard_mixing.tsv:
+Writes data/slavic/standard_mixing.tsv (the Slavic family; other families get their own folder):
     lang      ISO 639-1 code of the standard the form was found in
     form      the word form, in the script of that standard
     label     standard  - belongs to that standard
@@ -27,7 +27,7 @@ def main():
     kb = Path(sys.argv[1])
     sys.path.insert(0, str(kb / "tools"))
     from cross_leak import TO_CYR          # internal Latin -> Cyrillic, per language
-    out = Path(__file__).resolve().parent.parent / "data" / "standard_mixing.tsv"
+    out = Path(__file__).resolve().parent.parent / "data" / "slavic" / "standard_mixing.tsv"
     rows, head = [], None
     for line in (kb / "dictionary" / "verdicts.tsv").read_text(encoding="utf-8").splitlines():
         if not line.strip() or line.startswith("#"):

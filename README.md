@@ -10,19 +10,20 @@ language:
 - sl
 - sr
 - uk
-pretty_name: Slavic standards test
+pretty_name: Related languages test
 size_categories:
 - n<1K
 task_categories:
 - text-classification
 configs:
-- config_name: default
-  data_files: data/standard_mixing.tsv
+- config_name: slavic
+  data_files: data/slavic/standard_mixing.tsv
+  default: true
 ---
 
-# Slavic standards test
+# Related languages test
 
-Does a language model (or a word list) keep closely related Slavic standards apart?
+Does a language model (or a word list) keep closely related languages and standards apart?
 Croatian `kazalište` and Serbian `pozorište`, Slovak `teda` and Czech `tedy`, Macedonian
 `никогаш` and Bulgarian `никога` — a model trained on mixed web text tends to blur them.
 
@@ -38,7 +39,15 @@ Each row is a word form found in the word list of one standard, with a reviewed 
 | `reviewer` | who decided |
 | `date` | RRMMDD |
 
-Version 0: about 300 forms in bg, bs, cs, hr, mk, sk, sl, sr, uk.
+Data is grouped by language family, one folder each, same columns everywhere:
+
+| family | folder | languages | state |
+|---|---|---|---|
+| Slavic | `data/slavic/` | bg, bs, cs, hr, mk, sk, sl, sr, uk | version 0, about 300 forms |
+| Scandinavian | `data/scandinavian/` | nb, da, sv | planned |
+
+A test of writing one language in several scripts (Interslavic in Latin, Cyrillic and
+Glagolitic, Serbian in both of its alphabets) is planned as well.
 
 ## Where the data comes from
 
@@ -50,13 +59,15 @@ Internetová jazyková příručka, goroh, rechnik.chitanka.info) or a regional 
 Wiktionary. Forms that are colloquial but native stay `standard`. Dictionary findings are
 given as facts (form, usage label, link), never as quotations.
 
-`tools/export_from_keyboard.py` rebuilds `data/standard_mixing.tsv` from the keyboard
+`tools/export_from_keyboard.py` rebuilds `data/slavic/standard_mixing.tsv` from the keyboard
 repository.
 
 ## Corrections
 
 Corrections are welcome as issues or pull requests: the form, the proposed label and a
-source. The keyboard takes its data back from here.
+source. The keyboard takes its data back from here. Confirmations and corrections from
+people who type with the Interslove keyboard are planned as a further source, always as a
+conscious, voluntary report.
 
 ## License
 
