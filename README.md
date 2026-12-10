@@ -13,6 +13,7 @@ language:
 - sr
 - uk
 - isv
+- nb
 pretty_name: Related languages test
 size_categories:
 - n<1K
@@ -22,6 +23,8 @@ configs:
 - config_name: slavic
   data_files: data/slavic/standard_mixing.tsv
   default: true
+- config_name: scandinavian
+  data_files: data/scandinavian/standard_mixing.tsv
 - config_name: scripts
   data_files: data/scripts/script_pairs.tsv
 ---
@@ -49,7 +52,7 @@ Data is grouped by language family, one folder each, same columns everywhere:
 | family | folder | languages | state |
 |---|---|---|---|
 | Slavic | `data/slavic/` | be, bg, bs, cs, hr, mk, ru, sk, sl, sr, uk | version 0, about 400 forms |
-| Scandinavian | `data/scandinavian/` | nb, da, sv | planned |
+| Scandinavian | `data/scandinavian/` | nb (da, sv planned) | version 0, about 20 forms; Norwegian Bokmål checked against Bokmålsordboka (ordbøkene.no, CC-BY 4.0) |
 
 ## Scripts: one word, several alphabets
 
