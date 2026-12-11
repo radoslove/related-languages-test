@@ -14,6 +14,8 @@ language:
 - uk
 - isv
 - nb
+- da
+- sv
 - pl
 - de
 - nl
@@ -65,7 +67,7 @@ Data is grouped by language family, one folder each, same columns everywhere:
 | family | folder | languages | state |
 |---|---|---|---|
 | Slavic | `data/slavic/` | be, bg, bs, cs, hr, mk, pl, ru, sk, sl, sr, uk | version 0, about 750 forms |
-| Scandinavian | `data/scandinavian/` | nb (da, sv planned) | version 0, about 20 forms; Norwegian Bokmål checked against Bokmålsordboka (ordbøkene.no, CC-BY 4.0) |
+| Scandinavian | `data/scandinavian/` | da, nb, sv | version 0, about 80 forms; Norwegian Bokmål checked against Bokmålsordboka (ordbøkene.no, CC-BY 4.0) |
 | Romance | `data/romance/` | es, fr, it, ro | version 0, about 170 forms |
 | Germanic | `data/germanic/` | de, nl | version 0, about 70 forms |
 

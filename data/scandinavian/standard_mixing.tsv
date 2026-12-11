@@ -1,4 +1,36 @@
 lang	form	label	norm	source	reviewer	date
+da	barnebarnet	standard		https://en.wiktionary.org/wiki/barnebarnet#Danish	germanista	261211
+da	buren	neighbour		https://en.wiktionary.org/wiki/buren#Danish	germanista+wikt	261211
+da	datteren	standard		https://en.wiktionary.org/wiki/datteren#Danish	germanista	261211
+da	dock	neighbour		https://en.wiktionary.org/wiki/dock#Danish	germanista+wikt	261211
+da	eftersom	standard		https://en.wiktionary.org/wiki/eftersom#Danish	germanista	261211
+da	elskling	neighbour		https://en.wiktionary.org/wiki/elskling#Danish	germanista+wikt	261211
+da	fler	neighbour		https://en.wiktionary.org/wiki/fler#Danish	germanista+wikt	261211
+da	genom	neighbour		https://en.wiktionary.org/wiki/genom#Danish	germanista+wikt	261211
+da	glass	neighbour		https://en.wiktionary.org/wiki/glass#Danish	germanista+wikt	261211
+da	herregud	standard		https://en.wiktionary.org/wiki/herregud#Danish	germanista	261211
+da	hyggelig	standard		https://en.wiktionary.org/wiki/hyggelig#Danish	germanista	261211
+da	kvitte	neighbour		https://en.wiktionary.org/wiki/kvitte#Danish	germanista+wikt	261211
+da	mamma	neighbour		https://en.wiktionary.org/wiki/mamma#Danish	germanista+wikt	261211
+da	mulig	standard		https://en.wiktionary.org/wiki/mulig#Danish	germanista	261211
+da	nest	neighbour		https://en.wiktionary.org/wiki/nest#Danish	germanista+wikt	261211
+da	nydelig	standard		https://en.wiktionary.org/wiki/nydelig#Danish	germanista	261211
+da	partneren	standard		https://en.wiktionary.org/wiki/partneren#Danish	germanista	261211
+da	pass	neighbour		https://en.wiktionary.org/wiki/pass#Danish	germanista+wikt	261211
+da	press	neighbour		https://en.wiktionary.org/wiki/press#Danish	germanista+wikt	261211
+da	puss	neighbour		https://en.wiktionary.org/wiki/puss#Danish	germanista+wikt	261211
+da	reiser	neighbour		https://en.wiktionary.org/wiki/reiser#Danish	germanista+wikt	261211
+da	roll	neighbour		https://en.wiktionary.org/wiki/roll#Danish	germanista+wikt	261211
+da	samtidigt	standard		https://en.wiktionary.org/wiki/samtidigt#Danish	germanista	261211
+da	sluttet	standard		https://en.wiktionary.org/wiki/sluttet#Danish	germanista	261211
+da	still	neighbour		https://en.wiktionary.org/wiki/still#Danish	germanista+wikt	261211
+da	stund	standard		https://en.wiktionary.org/wiki/stund#Danish	germanista	261211
+da	sådant	standard		https://en.wiktionary.org/wiki/sådant#Danish	germanista	261211
+da	sønnen	standard		https://en.wiktionary.org/wiki/sønnen#Danish	germanista	261211
+da	søsteren	standard		https://en.wiktionary.org/wiki/søsteren#Danish	germanista	261211
+da	takle	neighbour		https://en.wiktionary.org/wiki/takle#Danish	germanista+wikt	261211
+da	takler	neighbour		https://en.wiktionary.org/wiki/takler#Danish	germanista+wikt	261211
+da	till	neighbour		https://en.wiktionary.org/wiki/till#Danish	germanista+wikt	261211
 nb	anderledes	neighbour	annerledes	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
 nb	att	neighbour	at	Leipzig Corpora Collection nob_newscrawl_2019_100K (CC BY 4.0) + Bokmålsordboka (ordbøkene.no, CC-BY 4.0)	norsk-tutor+korpus	261210
 nb	efter	neighbour	etter	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
@@ -23,3 +55,31 @@ nb	sig	standard		Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
 nb	såg	neighbour	så	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
 nb	till	neighbour	til	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
 nb	værelse	standard		Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+sv	andres	neighbour		https://en.wiktionary.org/wiki/andres#Swedish	germanista+wikt	261211
+sv	ballade	neighbour		https://en.wiktionary.org/wiki/ballade#Swedish	germanista+wikt	261211
+sv	besked	standard		https://en.wiktionary.org/wiki/besked#Swedish	germanista	261211
+sv	bring	neighbour		https://en.wiktionary.org/wiki/bring#Swedish	germanista+wikt	261211
+sv	dens	neighbour		https://en.wiktionary.org/wiki/dens#Swedish	germanista+wikt	261211
+sv	efterforskning	standard		https://en.wiktionary.org/wiki/efterforskning#Swedish	germanista	261211
+sv	fins	neighbour		https://en.wiktionary.org/wiki/fins#Swedish	germanista+wikt	261211
+sv	fortsatt	standard		https://en.wiktionary.org/wiki/fortsatt#Swedish	germanista	261211
+sv	gammel	neighbour		https://en.wiktionary.org/wiki/gammel#Swedish	germanista+wikt	261211
+sv	gaten	neighbour		https://en.wiktionary.org/wiki/gaten#Swedish	germanista+wikt	261211
+sv	grim	neighbour		https://en.wiktionary.org/wiki/grim#Swedish	germanista+wikt	261211
+sv	grundlag	standard		https://en.wiktionary.org/wiki/grundlag#Swedish	germanista	261211
+sv	jamen	standard		https://en.wiktionary.org/wiki/jamen#Swedish	germanista	261211
+sv	laboratoriet	standard		https://en.wiktionary.org/wiki/laboratoriet#Swedish	germanista	261211
+sv	lang	neighbour		https://en.wiktionary.org/wiki/lang#Swedish	germanista+wikt	261211
+sv	langs	neighbour		https://en.wiktionary.org/wiki/langs#Swedish	germanista+wikt	261211
+sv	lurt	neighbour		https://en.wiktionary.org/wiki/lurt#Swedish	germanista+wikt	261211
+sv	mann	neighbour		https://en.wiktionary.org/wiki/mann#Swedish	germanista+wikt	261211
+sv	naturligvis	neighbour		https://en.wiktionary.org/wiki/naturligvis#Swedish	germanista+wikt	261211
+sv	pose	neighbour		https://en.wiktionary.org/wiki/pose#Swedish	germanista+wikt	261211
+sv	sang	neighbour		https://en.wiktionary.org/wiki/sang#Swedish	germanista+wikt	261211
+sv	siste	neighbour		https://en.wiktionary.org/wiki/siste#Swedish	germanista+wikt	261211
+sv	sker	standard		https://en.wiktionary.org/wiki/sker#Swedish	germanista	261211
+sv	sådan	standard		https://en.wiktionary.org/wiki/sådan#Swedish	germanista	261211
+sv	tabbe	standard		https://en.wiktionary.org/wiki/tabbe#Swedish	germanista	261211
+sv	teller	neighbour		https://en.wiktionary.org/wiki/teller#Swedish	germanista+wikt	261211
+sv	viste	neighbour		https://en.wiktionary.org/wiki/viste#Swedish	germanista+wikt	261211
+sv	weekend	standard		https://en.wiktionary.org/wiki/weekend#Swedish	germanista	261211
