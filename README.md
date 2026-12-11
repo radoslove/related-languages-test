@@ -14,9 +14,16 @@ language:
 - uk
 - isv
 - nb
+- pl
+- de
+- nl
+- es
+- fr
+- it
+- ro
 pretty_name: Related languages test
 size_categories:
-- n<1K
+- 1K<n<10K
 task_categories:
 - text-classification
 configs:
@@ -25,6 +32,12 @@ configs:
   default: true
 - config_name: scandinavian
   data_files: data/scandinavian/standard_mixing.tsv
+- config_name: romance
+  data_files: data/romance/standard_mixing.tsv
+- config_name: germanic
+  data_files: data/germanic/standard_mixing.tsv
+- config_name: english_in_subtitles
+  data_files: data/english_in_subtitles/standard_mixing.tsv
 - config_name: scripts
   data_files: data/scripts/script_pairs.tsv
 ---
@@ -51,8 +64,21 @@ Data is grouped by language family, one folder each, same columns everywhere:
 
 | family | folder | languages | state |
 |---|---|---|---|
-| Slavic | `data/slavic/` | be, bg, bs, cs, hr, mk, ru, sk, sl, sr, uk | version 0, about 400 forms |
+| Slavic | `data/slavic/` | be, bg, bs, cs, hr, mk, pl, ru, sk, sl, sr, uk | version 0, about 750 forms |
 | Scandinavian | `data/scandinavian/` | nb (da, sv planned) | version 0, about 20 forms; Norwegian Bokmål checked against Bokmålsordboka (ordbøkene.no, CC-BY 4.0) |
+| Romance | `data/romance/` | es, fr, it, ro | version 0, about 170 forms |
+| Germanic | `data/germanic/` | de, nl | version 0, about 70 forms |
+
+## English in subtitles
+
+`data/english_in_subtitles/standard_mixing.tsv` (config `english_in_subtitles`) is a different
+kind of mixing: English words in the word lists of de, es, fr, it and nl, which come from
+English dialogue and song lyrics left in the subtitles the lists were built from. Same columns;
+`neighbour` here means an English form that is not a word of that language (`nl without`,
+`fr have`), `standard` a word of that language that only looks English — a native homograph
+(`nl want`, `fr place`, `de still`) or a loanword in real use (`sorry`, `okay`). A form is
+labelled `neighbour` only when it is absent from that language's Wiktionary entries; about
+1 300 forms, version 0.
 
 ## Scripts: one word, several alphabets
 
@@ -89,8 +115,8 @@ Internetová jazyková příručka, goroh, rechnik.chitanka.info) or a regional 
 Wiktionary. Forms that are colloquial but native stay `standard`. Dictionary findings are
 given as facts (form, usage label, link), never as quotations.
 
-`tools/export_from_keyboard.py` rebuilds `data/slavic/standard_mixing.tsv` from the keyboard
-repository.
+`tools/export_from_keyboard.py` rebuilds every `data/<family>/standard_mixing.tsv` from the
+keyboard repository.
 
 ## Corrections
 

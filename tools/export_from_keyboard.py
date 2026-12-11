@@ -6,7 +6,8 @@ and verdicts without a source stay out.
 
     python -X utf8 tools/export_from_keyboard.py C:/Projects/keyboard-interslavic
 
-Writes data/<family>/standard_mixing.tsv (slavic, scandinavian), one file per family:
+Writes data/<family>/standard_mixing.tsv (slavic, scandinavian, romance, germanic,
+english_in_subtitles), one file per family:
     lang      ISO 639-1 code of the standard the form was found in
     form      the word form, in the script of that standard
     label     standard  - belongs to that standard
@@ -21,7 +22,21 @@ import sys
 from pathlib import Path
 
 SOURCED = re.compile(r"hjp|fran\.si|ujc|goroh|chitanka|juls|wiktionary|kaikki|ordbokene|ord\.uib|leipzig", re.I)
-FAMILY = {"nb": "scandinavian", "da": "scandinavian", "sv": "scandinavian", "nn": "scandinavian"}
+FAMILY = {"nb": "scandinavian", "da": "scandinavian", "sv": "scandinavian", "nn": "scandinavian",
+          "es": "romance", "fr": "romance", "it": "romance", "ro": "romance",
+          "de": "germanic", "nl": "germanic"}
+SLAVIC = {"be", "bg", "bs", "cs", "hr", "mk", "pl", "ru", "sk", "sl", "sr", "uk"}
+# English lines in subtitles are not a related standard: their verdicts go to a
+# folder of their own, whatever the language of the list.
+ENGLISH = re.compile(r"angielsk", re.I)
+
+
+def family(lang, reason):
+    if ENGLISH.search(reason):
+        return "english_in_subtitles"
+    if lang in FAMILY:
+        return FAMILY[lang]
+    return "slavic" if lang in SLAVIC else None
 
 
 def main():
@@ -49,7 +64,10 @@ def main():
         else:
             m = re.search(r"w normie: ([^|;,()]+)", r["reason"])
             norm = m.group(1).strip() if m and label == "neighbour" else ""
-        rows.append([FAMILY.get(lang, "slavic"), lang, dec(r["form"]), label, norm, (r["source"].split()[0] if r["source"].startswith("http") else r["source"]), r["who"], r["date"]])
+        fam = family(lang, r["reason"])
+        if fam is None or re.search(r"diakryt", r["reason"]):
+            continue   # a spelling fix (missing diacritics) is not a neighbour's form
+        rows.append([fam, lang, dec(r["form"]), label, norm, (r["source"].split()[0] if r["source"].startswith("http") else r["source"]), r["who"], r["date"]])
     rows.sort()
     from collections import Counter
     for fam in sorted({x[0] for x in rows}):
